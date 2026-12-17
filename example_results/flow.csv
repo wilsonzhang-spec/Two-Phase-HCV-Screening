@@ -1,0 +1,13 @@
+"cohort","stage","R","n"
+"test","Phase 1 alert","0",24
+"test","Phase 2 alert","0",60
+"test","No alert","0",20
+"test","Phase 1 alert","1",13
+"test","Phase 2 alert","1",8
+"test","No alert","1",0
+"temporal","Phase 1 alert","0",51
+"temporal","Phase 2 alert","0",89
+"temporal","No alert","0",16
+"temporal","Phase 1 alert","1",31
+"temporal","Phase 2 alert","1",9
+"temporal","No alert","1",1
