@@ -1,0 +1,5 @@
+outputs/
+outputs_smoke/
+.Rhistory
+.RData
+.Rproj.user/
